@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", serif;
+  
+  --color-navy: #050505;
+  --color-crimson: #8b0000;
+  --color-gold: #d4af37;
+  --color-gold-light: #f1d37c;
+}
+
+@layer base {
+  body {
+    @apply bg-[#050505] text-white font-sans;
+  }
+}
+
+.monument-text {
+  @apply font-serif tracking-[-0.05em] leading-[0.8] uppercase font-black;
+}
+
+.brutal-border {
+  @apply border border-white/20;
+}
+
+.rail-text {
+  writing-mode: vertical-rl;
+  @apply rotate-180 text-[10px] uppercase tracking-[0.5em] font-bold text-white/40;
+}
